@@ -1,0 +1,87 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4">
+    {{ unit.unit }}
+</h2>
+
+<div class="row">
+
+<div class="col-md-3">
+
+    <div class="list-group">
+
+        <a href="{{ url_for('four_marks',
+        unit_no=unit.unit.split(' ')[1]) }}"
+           class="list-group-item">
+
+            4 Marks Questions
+
+        </a>
+
+        <a href="{{ url_for('eight_marks',
+        unit_no=unit.unit.split(' ')[1]) }}"
+           class="list-group-item">
+
+            8 Marks Questions
+
+        </a>
+
+        <a href="{{ url_for('sixteen_marks',
+        unit_no=unit.unit.split(' ')[1]) }}"
+           class="list-group-item">
+
+            16 Marks Questions
+
+        </a>
+
+        <a href="{{ url_for('important_questions',
+        unit_no=unit.unit.split(' ')[1]) }}"
+           class="list-group-item">
+
+            Important Questions
+
+        </a>
+
+    </div>
+
+</div>
+
+<div class="col-md-9">
+
+    <div class="card">
+
+        <div class="card-header">
+            Topics
+        </div>
+
+        <div class="card-body">
+
+            <div class="list-group">
+
+            {% for topic in unit.topics %}
+
+                <a href="{{ url_for('topic_page',
+                        unit_no=unit.unit.split(' ')[1],
+                        topic_id=loop.index0) }}"
+
+                   class="list-group-item">
+
+                    {{ topic.title }}
+
+                </a>
+
+            {% endfor %}
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+{% endblock %}

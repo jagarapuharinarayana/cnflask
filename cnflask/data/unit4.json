@@ -1,0 +1,169 @@
+{
+  "unit": "Unit 4",
+  "topics": [
+    {
+      "title": "ALOHA",
+      "answer": "ALOHA is a random access protocol in which stations transmit data whenever they have data to send. If a collision occurs, the sender waits for a random period and retransmits. It is simple and suitable for distributed networks. ALOHA is classified into Pure ALOHA and Slotted ALOHA."
+    },
+    {
+      "title": "Pure ALOHA",
+      "answer": "In Pure ALOHA, a station can transmit data at any time. If two stations transmit simultaneously, collisions occur. The vulnerable period is 2T, where T is the frame transmission time. The maximum throughput of Pure ALOHA is 18.4%. Although simple, it suffers from frequent collisions."
+    },
+    {
+      "title": "Slotted ALOHA",
+      "answer": "Slotted ALOHA divides time into equal slots, and transmission can begin only at the start of a slot. This reduces collisions and improves efficiency. The vulnerable period becomes T. The maximum throughput is 36.8%, which is twice that of Pure ALOHA."
+    },
+    {
+      "title": "Throughput Derivation of ALOHA",
+      "answer": "Throughput represents the successful transmission rate. For Pure ALOHA, S = G × e^(-2G), where G is the offered load. Maximum throughput occurs at G = 0.5 and equals 0.184. For Slotted ALOHA, S = G × e^(-G), and maximum throughput occurs at G = 1 with value 0.368."
+    },
+    {
+      "title": "Vulnerable Time",
+      "answer": "Vulnerable time is the period during which a frame may suffer a collision. In Pure ALOHA, vulnerable time is 2T. In Slotted ALOHA, vulnerable time is reduced to T. Reducing vulnerable time improves throughput and efficiency."
+    },
+    {
+      "title": "Advantages and Disadvantages of ALOHA",
+      "answer": "Advantages include simplicity, ease of implementation and suitability for distributed systems. Disadvantages include high collision probability, low throughput and inefficient bandwidth utilization."
+    },
+    {
+      "title": "CSMA (Carrier Sense Multiple Access)",
+      "answer": "CSMA is a protocol in which a station senses the channel before transmitting. If the channel is idle, transmission begins; otherwise, the station waits. This reduces collisions compared to ALOHA and improves network efficiency."
+    },
+    {
+      "title": "1-Persistent CSMA",
+      "answer": "In 1-Persistent CSMA, a station continuously senses the channel. As soon as the channel becomes idle, it transmits immediately. This increases channel utilization but may lead to collisions when multiple stations are waiting."
+    },
+    {
+      "title": "Non-Persistent CSMA",
+      "answer": "In Non-Persistent CSMA, if the channel is busy, the station waits for a random period before sensing again. This reduces collisions but may increase transmission delay."
+    },
+    {
+      "title": "p-Persistent CSMA",
+      "answer": "p-Persistent CSMA is used in slotted channels. When the channel becomes idle, a station transmits with probability p and waits with probability (1-p). This balances channel utilization and collision probability."
+    },
+    {
+      "title": "CSMA/CD",
+      "answer": "Carrier Sense Multiple Access with Collision Detection (CSMA/CD) allows stations to detect collisions while transmitting. Upon detecting a collision, transmission is stopped and a jam signal is sent. After a random backoff period, retransmission is attempted. CSMA/CD is used in traditional Ethernet."
+    },
+    {
+      "title": "Collision Detection",
+      "answer": "Collision Detection is the process of identifying simultaneous transmissions on a shared medium. When a collision occurs, transmitting stations stop transmission and retransmit after a random delay."
+    },
+    {
+      "title": "Binary Exponential Backoff",
+      "answer": "Binary Exponential Backoff is an algorithm used after collisions. After the first collision, a station waits for either 0 or 1 slot time. After each subsequent collision, the waiting range doubles. This reduces repeated collisions."
+    },
+    {
+      "title": "CSMA/CD Throughput",
+      "answer": "CSMA/CD improves throughput by reducing collisions through carrier sensing and collision detection. Throughput depends on propagation delay, transmission time and network load. Ethernet achieves high efficiency using this protocol."
+    },
+    {
+      "title": "CSMA/CA",
+      "answer": "Carrier Sense Multiple Access with Collision Avoidance (CSMA/CA) attempts to avoid collisions before transmission. Stations wait for a random backoff period and use acknowledgments to ensure successful delivery. It is widely used in wireless LANs."
+    },
+    {
+      "title": "Inter Frame Space (IFS)",
+      "answer": "IFS is a waiting period used in CSMA/CA before transmission. Different IFS values provide priority levels for various frame types and help coordinate access to the wireless medium."
+    },
+    {
+      "title": "Contention Window",
+      "answer": "The Contention Window defines the range from which a random backoff value is selected before transmission. A larger contention window reduces collision probability under heavy network traffic."
+    },
+    {
+      "title": "Acknowledgement in CSMA/CA",
+      "answer": "After receiving a frame successfully, the receiver sends an acknowledgment (ACK). If the sender does not receive an ACK within a specified time, the frame is retransmitted."
+    },
+    {
+      "title": "Reservation Method",
+      "answer": "Reservation is a controlled access method where stations reserve future transmission slots before sending data. It avoids collisions and provides predictable channel access."
+    },
+    {
+      "title": "Polling Method",
+      "answer": "Polling is a controlled access technique in which a central controller sequentially invites stations to transmit. Only the polled station can send data, eliminating collisions."
+    },
+    {
+      "title": "Token Passing",
+      "answer": "Token Passing uses a special control frame called a token. A station can transmit data only when it possesses the token. This method provides orderly channel access and avoids collisions."
+    },
+    {
+      "title": "FDMA",
+      "answer": "Frequency Division Multiple Access allocates separate frequency bands to different users. Each user transmits continuously on its assigned frequency. FDMA is commonly used in analog communication systems."
+    },
+    {
+      "title": "TDMA",
+      "answer": "Time Division Multiple Access assigns different time slots to users sharing the same frequency channel. Each user transmits only during its allocated slot. TDMA improves bandwidth utilization and supports digital communication."
+    },
+    {
+      "title": "CDMA",
+      "answer": "Code Division Multiple Access allows multiple users to transmit simultaneously over the same frequency band using unique spreading codes. Receivers use the corresponding code to extract the desired signal. CDMA provides high capacity and resistance to interference."
+    },
+    {
+      "title": "Network Layer Design Issues",
+      "answer": "The Network Layer is responsible for routing, addressing and packet forwarding. Important design issues include service types, routing strategies, congestion control and packet switching techniques."
+    },
+    {
+      "title": "Store and Forward Packet Switching",
+      "answer": "In Store and Forward Packet Switching, each intermediate node receives the entire packet, stores it temporarily and forwards it to the next node. This ensures reliable transmission but introduces delay."
+    },
+    {
+      "title": "Connection-Oriented Service",
+      "answer": "Connection-Oriented Service establishes a logical path before data transfer. Packets follow the same route, ensuring ordered delivery. Virtual Circuit networks use this service."
+    },
+    {
+      "title": "Connectionless Service",
+      "answer": "Connectionless Service does not require path establishment. Each packet is routed independently and may follow different paths. Datagram networks use this approach."
+    },
+    {
+      "title": "Virtual Circuit Subnet",
+      "answer": "A Virtual Circuit Subnet establishes a logical path before data transmission. The process includes setup, data transfer and teardown phases. All packets follow the same route, ensuring ordered delivery."
+    },
+    {
+      "title": "Datagram Subnet",
+      "answer": "A Datagram Subnet treats each packet independently. No connection setup is required. Packets may take different routes and arrive out of order, requiring reassembly at the destination."
+    },
+    {
+      "title": "Datagram vs Virtual Circuit",
+      "answer": "Datagram networks route packets independently without setup. Virtual Circuit networks establish a path before transmission. Datagram networks provide flexibility, while Virtual Circuits ensure ordered delivery and simplified forwarding."
+    },
+    {
+      "title": "Shortest Path Routing",
+      "answer": "Shortest Path Routing selects the path with minimum cost between source and destination. Metrics such as hop count, delay and bandwidth may be used. Dijkstra's algorithm is commonly applied."
+    },
+    {
+      "title": "Dijkstra Algorithm",
+      "answer": "Dijkstra's Algorithm computes the shortest path from a source node to all other nodes in a network. It repeatedly selects the nearest unvisited node and updates path costs until all nodes are processed."
+    },
+    {
+      "title": "Hierarchical Routing",
+      "answer": "Hierarchical Routing divides a large network into regions or clusters. Routing information is summarized within each region, reducing routing table size and improving scalability."
+    },
+    {
+      "title": "Flooding",
+      "answer": "Flooding sends incoming packets through all outgoing links except the one on which the packet arrived. It guarantees packet delivery but creates excessive traffic. Sequence numbers are used to prevent duplicate packets."
+    },
+    {
+      "title": "Link State Routing",
+      "answer": "In Link State Routing, each router discovers neighbors, measures link costs and distributes link-state information to all routers. Every router builds a complete network map and calculates shortest paths using Dijkstra's algorithm."
+    },
+    {
+      "title": "Distance Vector Routing",
+      "answer": "Distance Vector Routing uses the Bellman-Ford algorithm. Routers exchange routing tables with neighbors and update path information iteratively. It is simple but may suffer from routing loops."
+    },
+    {
+      "title": "Count-to-Infinity Problem",
+      "answer": "The Count-to-Infinity Problem occurs in Distance Vector Routing when routers continuously increase route metrics after a link failure. Solutions include Split Horizon, Poison Reverse and route poisoning."
+    },
+    {
+      "title": "Adaptive Routing",
+      "answer": "Adaptive Routing dynamically adjusts routing decisions based on network conditions such as traffic load, delay and link failures. It improves performance and fault tolerance."
+    },
+    {
+      "title": "Broadcasting",
+      "answer": "Broadcasting delivers packets from one source to all nodes in a network. Techniques include Flooding, Reverse Path Forwarding and Spanning Tree Broadcasting."
+    },
+    {
+      "title": "Multicasting",
+      "answer": "Multicasting delivers packets from a source to a selected group of receivers. It reduces bandwidth consumption by avoiding multiple unicast transmissions and is widely used in video conferencing and streaming applications."
+    }
+  ]
+}

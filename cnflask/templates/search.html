@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>
+
+Search Results :
+{{ keyword }}
+
+</h2>
+
+<hr>
+
+{% if results %}
+
+    {% for item in results %}
+
+    <div class="card mb-3">
+
+        <div class="card-body">
+
+            <h5>
+
+                {{ item.title }}
+
+            </h5>
+
+            <p>
+
+                Unit :
+                {{ item.unit }}
+
+            </p>
+
+            <p>
+
+                Type :
+                {{ item.type }}
+
+            </p>
+
+        </div>
+
+    </div>
+
+    {% endfor %}
+
+{% else %}
+
+<div class="alert alert-danger">
+
+    No Results Found
+
+</div>
+
+{% endif %}
+
+{% endblock %}

@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="text-center mb-5">
+
+    <h1>Computer Networks</h1>
+
+    <p>
+        Unit Wise Study Material
+    </p>
+
+</div>
+
+<div class="row">
+
+{% for unit in units %}
+
+<div class="col-md-4 mb-4">
+
+    <div class="card shadow">
+
+        <div class="card-body text-center">
+
+            <h3>{{ unit.name }}</h3>
+
+            <a href="{{ url_for('unit_page',
+                                unit_no=unit.id) }}"
+               class="btn btn-success mt-3">
+
+                Open Unit
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endblock %}

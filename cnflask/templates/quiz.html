@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>
+
+Unit {{ unit_no }}
+Quiz
+
+</h2>
+
+{% for q in questions %}
+
+<div class="card mb-3">
+
+    <div class="card-body">
+
+        <h5>
+
+            {{ loop.index }}.
+            {{ q.question }}
+
+        </h5>
+
+        <button
+        class="btn btn-success mt-2"
+        onclick="showAnswer('{{ loop.index }}')">
+
+            Show Answer
+
+        </button>
+
+        <div id="ans{{ loop.index }}"
+             style="display:none;"
+             class="mt-3">
+
+            {{ q.answer }}
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endfor %}
+
+<script>
+
+function showAnswer(id)
+{
+    document.getElementById(
+    "ans"+id).style.display="block";
+}
+
+</script>
+
+{% endblock %}

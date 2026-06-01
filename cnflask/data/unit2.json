@@ -1,0 +1,101 @@
+{
+  "unit": "Unit 2",
+  "topics": [
+    {
+      "title": "Multiplexing",
+      "answer": "Multiplexing is a technique used to transmit multiple signals simultaneously over a single communication channel. It improves bandwidth utilization and reduces transmission cost. A multiplexer combines multiple input signals at the sender side, and a demultiplexer separates them at the receiver side. Common multiplexing techniques include Frequency Division Multiplexing (FDM), Time Division Multiplexing (TDM) and Wavelength Division Multiplexing (WDM). Multiplexing is widely used in telephone systems, cable television and optical communication networks."
+    },
+    {
+      "title": "Frequency Division Multiplexing (FDM)",
+      "answer": "Frequency Division Multiplexing divides the available bandwidth of a communication channel into multiple frequency bands. Each signal is assigned a unique frequency range and transmitted simultaneously. Guard bands are used between channels to prevent interference. FDM is commonly used in radio broadcasting, television transmission and cable networks. Its advantages include simultaneous transmission and continuous communication, while disadvantages include bandwidth wastage due to guard bands and possible interference."
+    },
+    {
+      "title": "Time Division Multiplexing (TDM)",
+      "answer": "Time Division Multiplexing allows multiple signals to share the same communication channel by allocating different time slots to each signal. Each user transmits data during its assigned slot. TDM improves channel utilization and supports digital communication. It is widely used in telephone systems and digital networks. TDM is classified into Synchronous TDM and Statistical TDM."
+    },
+    {
+      "title": "Synchronous TDM",
+      "answer": "In Synchronous TDM, fixed time slots are allocated to each input device regardless of whether the device has data to transmit. The slots repeat in a cyclic manner. This method is simple and predictable but may waste bandwidth when some devices are idle. It is suitable for systems where data transmission is continuous and regular."
+    },
+    {
+      "title": "Statistical TDM",
+      "answer": "Statistical TDM dynamically allocates time slots only to active devices that have data to send. This improves bandwidth utilization compared to Synchronous TDM. Frames contain addressing information to identify the source and destination. Statistical TDM is efficient for bursty traffic but requires more complex processing."
+    },
+    {
+      "title": "Wavelength Division Multiplexing (WDM)",
+      "answer": "Wavelength Division Multiplexing is used in fiber optic communication systems. Different optical signals are transmitted simultaneously using different wavelengths of light over a single optical fiber. WDM significantly increases the capacity of fiber networks and supports long-distance communication. It is widely used in modern high-speed optical communication systems."
+    },
+    {
+      "title": "AT&T and T-Series Hierarchy",
+      "answer": "The AT&T T-Series hierarchy is a digital transmission system used in telecommunications. It combines multiple voice channels into higher-capacity digital signals. T1 carries 24 voice channels at 1.544 Mbps, while higher levels such as T2, T3 and T4 provide increased transmission rates. This hierarchy enables efficient multiplexing and long-distance communication."
+    },
+    {
+      "title": "Difference Between Synchronous and Statistical TDM",
+      "answer": "Synchronous TDM assigns fixed time slots to all devices irrespective of traffic, whereas Statistical TDM allocates slots dynamically to active devices. Synchronous TDM may waste bandwidth when devices are idle, while Statistical TDM improves channel utilization. Statistical TDM requires addressing information and more processing, whereas Synchronous TDM is simpler and easier to implement."
+    },
+    {
+      "title": "Switching Concepts",
+      "answer": "Switching is the process of directing data from a source to a destination through intermediate nodes in a network. It allows multiple users to share communication resources efficiently. The major switching techniques are Circuit Switching, Message Switching and Packet Switching. Switching improves network utilization and supports communication between geographically distributed devices."
+    },
+    {
+      "title": "Circuit Switching",
+      "answer": "Circuit Switching establishes a dedicated communication path between sender and receiver before data transmission begins. The path remains reserved throughout the communication session. It consists of setup, data transfer and teardown phases. Circuit switching provides guaranteed bandwidth and low delay but wastes resources when the circuit is idle. Telephone networks are a common example."
+    },
+    {
+      "title": "Message Switching",
+      "answer": "Message Switching follows a store-and-forward approach. Entire messages are stored at intermediate nodes before being forwarded to the next node. No dedicated path is established. This method improves channel utilization but introduces significant delay due to message storage and forwarding. It is not suitable for real-time communication."
+    },
+    {
+      "title": "Packet Switching",
+      "answer": "Packet Switching divides messages into smaller packets for transmission. Each packet may travel independently through the network and is reassembled at the destination. Packet switching provides efficient bandwidth utilization and supports multiple users. It is widely used in modern computer networks and the Internet."
+    },
+    {
+      "title": "Datagram Packet Switching",
+      "answer": "In Datagram Packet Switching, each packet is treated independently and may follow a different route to the destination. Routing decisions are made individually for every packet. Packets may arrive out of order and require reassembly. The Internet Protocol (IP) uses datagram packet switching."
+    },
+    {
+      "title": "Virtual Circuit Switching",
+      "answer": "Virtual Circuit Switching establishes a logical path before data transmission begins. All packets follow the same route through the network. It provides ordered packet delivery and simplified routing. Virtual circuits combine advantages of both circuit switching and packet switching."
+    },
+    {
+      "title": "Crossbar Switch",
+      "answer": "A Crossbar Switch consists of multiple input and output lines connected through a grid of switching points. Any input can be connected to any output simultaneously. Crossbar switches provide high performance and parallel communication but become expensive as the number of ports increases."
+    },
+    {
+      "title": "Multistage Switching",
+      "answer": "Multistage Switching reduces the hardware complexity of crossbar switches by using multiple smaller switching stages. It requires fewer switching elements and lowers implementation cost. Although efficient, blocking may occur in some multistage configurations."
+    },
+    {
+      "title": "Delay in Circuit Switched Networks",
+      "answer": "Delay in Circuit Switched Networks consists of circuit setup delay, propagation delay and transmission delay. Once the circuit is established, data transfer occurs with minimal delay. Setup time is the major overhead before communication begins."
+    },
+    {
+      "title": "Delay in Datagram Networks",
+      "answer": "Datagram networks experience processing delay, queueing delay, transmission delay and propagation delay. Since each packet is routed independently, delays may vary between packets, leading to possible out-of-order delivery."
+    },
+    {
+      "title": "Delay in Virtual Circuit Networks",
+      "answer": "Virtual Circuit Networks experience setup delay during connection establishment, followed by transmission and propagation delays. Since all packets follow the same path, delay variation is reduced and packet ordering is maintained."
+    },
+    {
+      "title": "Circuit Switching vs Packet Switching",
+      "answer": "Circuit Switching uses a dedicated path and reserved resources, while Packet Switching shares network resources dynamically. Circuit Switching provides guaranteed bandwidth and low delay but wastes resources. Packet Switching is more efficient, economical and suitable for bursty data communication. The Internet primarily uses Packet Switching."
+    },
+    {
+      "title": "Datagram vs Virtual Circuit Networks",
+      "answer": "Datagram networks route each packet independently and do not require connection setup. Virtual Circuit networks establish a logical path before transmission. Datagram routing offers flexibility but may result in out-of-order delivery. Virtual circuits provide ordered delivery and simplified packet forwarding."
+    },
+    {
+      "title": "Metropolitan Area Network (MAN)",
+      "answer": "A Metropolitan Area Network covers a city or metropolitan region. It connects multiple LANs using high-speed communication links. MANs are commonly used by universities, corporations and government organizations. They provide greater coverage than LANs but smaller coverage than WANs."
+    },
+    {
+      "title": "Wide Area Network (WAN)",
+      "answer": "A Wide Area Network spans large geographic areas such as countries or continents. It interconnects LANs and MANs using public or private communication links. WANs support long-distance communication and global connectivity. The Internet is the largest example of a WAN."
+    },
+    {
+      "title": "Internet Architecture",
+      "answer": "Internet Architecture is based on the TCP/IP protocol suite. It consists of end systems, routers, communication links and network service providers. Data is transmitted using packet switching and routed through interconnected networks. The architecture supports scalability, interoperability and reliable communication across the globe."
+    }
+  ]
+}

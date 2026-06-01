@@ -1,0 +1,185 @@
+{
+  "unit": "Unit 6",
+  "topics": [
+    {
+      "title": "World Wide Web (WWW)",
+      "answer": "The World Wide Web (WWW) is a global information system that allows users to access and share documents over the Internet. It was developed by Tim Berners-Lee. The WWW uses web browsers and web servers to exchange information through HTTP. Web pages are interconnected through hyperlinks, enabling easy navigation."
+    },
+    {
+      "title": "Architecture of WWW",
+      "answer": "The WWW follows a client-server architecture. A client (web browser) sends requests to a web server using HTTP. The server processes the request and returns the required web page. Components include Browser, Web Server, URL, HTTP and HTML documents. This architecture enables distributed information sharing across the Internet."
+    },
+    {
+      "title": "Client-Server Architecture",
+      "answer": "Client-Server Architecture is a distributed computing model where clients request services and servers provide them. Clients initiate communication, while servers process requests and send responses. This architecture improves resource sharing, scalability and centralized management."
+    },
+    {
+      "title": "Browser and Web Server",
+      "answer": "A browser is a software application used to access and display web pages. Examples include Chrome, Firefox and Edge. A web server stores web pages and responds to client requests. Examples include Apache, Nginx and IIS."
+    },
+    {
+      "title": "Working of WWW",
+      "answer": "When a user enters a URL, the browser sends an HTTP request to the web server. The server processes the request and returns the requested web page. The browser interprets HTML content and displays it to the user. This process allows users to access information globally."
+    },
+    {
+      "title": "Distributed Services in WWW",
+      "answer": "Distributed services in WWW provide access to information across multiple servers and locations. They support resource sharing, scalability and fault tolerance. Examples include distributed databases, cloud services and content delivery networks."
+    },
+    {
+      "title": "Uniform Resource Locator (URL)",
+      "answer": "A URL is the address used to identify resources on the Internet. It specifies the protocol, host name, port number and resource path. URLs allow browsers to locate and access web resources efficiently."
+    },
+    {
+      "title": "Components of URL",
+      "answer": "A URL consists of Protocol, Host Computer, Port Number and Path. Example: https://www.example.com:443/index.html. Here https is the protocol, www.example.com is the host, 443 is the port and index.html is the path."
+    },
+    {
+      "title": "HTTP Protocol",
+      "answer": "HTTP (Hyper Text Transfer Protocol) is the communication protocol used for transferring web pages between clients and servers. It follows a request-response model and operates at the Application Layer."
+    },
+    {
+      "title": "FTP Protocol",
+      "answer": "FTP (File Transfer Protocol) is used for transferring files between computers over a network. It supports uploading, downloading and file management operations using TCP connections."
+    },
+    {
+      "title": "Telnet Protocol",
+      "answer": "Telnet is a remote login protocol that allows users to access remote systems through a command-line interface. It transmits data in plain text and has largely been replaced by SSH."
+    },
+    {
+      "title": "Hyper Text Markup Language (HTML)",
+      "answer": "HTML is the standard markup language used to create web pages. It uses tags to define document structure, formatting, hyperlinks, images, tables and forms. Browsers interpret HTML to display content."
+    },
+    {
+      "title": "Features of HTML",
+      "answer": "HTML is simple, platform independent and easy to learn. It supports hyperlinks, multimedia integration, forms, tables and document formatting. HTML serves as the foundation of web development."
+    },
+    {
+      "title": "HTML Document Structure",
+      "answer": "An HTML document contains elements such as <html>, <head>, <title> and <body>. The head section contains metadata, while the body section contains visible content displayed by the browser."
+    },
+    {
+      "title": "Cookies",
+      "answer": "Cookies are small text files stored on the user's computer by a web browser. They maintain user sessions, store preferences and track user activities. Cookies improve personalization and website functionality."
+    },
+    {
+      "title": "Fields of Cookies",
+      "answer": "Cookie fields include Name-Value Pair, Domain, Path, Expiration Time and Secure Attribute. These fields determine how cookies are stored and accessed by web applications."
+    },
+    {
+      "title": "Cookie Operations",
+      "answer": "Cookie operations include creation, storage, transmission and deletion. Servers send cookies to browsers using HTTP headers, and browsers return them with future requests."
+    },
+    {
+      "title": "HTTP (Hyper Text Transfer Protocol)",
+      "answer": "HTTP is an Application Layer protocol used for communication between web browsers and web servers. It follows a request-response mechanism and supports stateless communication."
+    },
+    {
+      "title": "Characteristics of HTTP",
+      "answer": "HTTP is connectionless, stateless and media independent. It supports client-server communication, caching and extensibility through headers."
+    },
+    {
+      "title": "HTTP Transaction Model",
+      "answer": "The HTTP transaction model consists of a client sending a request and the server responding with the requested resource. The process includes connection establishment, request transmission, response generation and connection termination."
+    },
+    {
+      "title": "Client-Server Communication in HTTP",
+      "answer": "HTTP communication begins when a client sends a request to a server. The server processes the request and returns a response containing status information and requested content."
+    },
+    {
+      "title": "Request-Response Mechanism",
+      "answer": "In HTTP, clients send requests and servers send responses. Requests contain methods such as GET and POST, while responses contain status codes and requested resources."
+    },
+    {
+      "title": "Persistent and Non-Persistent Connections",
+      "answer": "Non-persistent connections establish a separate TCP connection for each request. Persistent connections allow multiple requests over a single connection, reducing overhead and improving performance."
+    },
+    {
+      "title": "HTTP Request Message",
+      "answer": "An HTTP request message consists of a Request Line, Header Fields, Blank Line and optional Message Body. It is sent by a client to request resources from a server."
+    },
+    {
+      "title": "HTTP Response Message",
+      "answer": "An HTTP response message consists of a Status Line, Header Fields, Blank Line and optional Message Body. It is returned by the server to provide requested information."
+    },
+    {
+      "title": "HTTP Methods",
+      "answer": "HTTP methods define actions performed on resources. Common methods include GET, POST, HEAD, PUT and DELETE. Each method serves a specific purpose in web communication."
+    },
+    {
+      "title": "HTTP Headers",
+      "answer": "HTTP headers provide additional information about requests and responses. Examples include Host, Content-Length, Authorization, Accept-Language, Cookie and Set-Cookie."
+    },
+    {
+      "title": "MIME (Multipurpose Internet Mail Extensions)",
+      "answer": "MIME extends email and HTTP capabilities by supporting multiple content types such as text, images, audio and video. MIME allows multimedia data to be transmitted over the Internet."
+    },
+    {
+      "title": "MIME Header Fields",
+      "answer": "MIME headers include MIME-Version, Content-Type, Content-Transfer-Encoding, Content-ID and Content-Description. These fields describe the content and encoding of transmitted data."
+    },
+    {
+      "title": "MIME Types and Subtypes",
+      "answer": "MIME defines types such as Text, Image, Audio, Video, Application, Multipart and Message. Each type contains subtypes specifying the format of the content."
+    },
+    {
+      "title": "Wireless Application Protocol (WAP)",
+      "answer": "WAP is a protocol suite designed for accessing Internet services on mobile devices. It enables wireless communication and supports mobile browsing through optimized protocols."
+    },
+    {
+      "title": "WAP Architecture",
+      "answer": "WAP architecture consists of WAE, WSP, WTP, WTLS and WDP layers. These layers provide application services, session management, transaction support, security and transport functionality."
+    },
+    {
+      "title": "Wireless Markup Language (WML)",
+      "answer": "WML is a markup language used in WAP applications. It is optimized for small-screen mobile devices and provides a lightweight alternative to HTML."
+    },
+    {
+      "title": "WSP (Wireless Session Protocol)",
+      "answer": "WSP provides session management services in WAP architecture. It establishes, maintains and terminates communication sessions between mobile devices and servers."
+    },
+    {
+      "title": "WTP (Wireless Transaction Protocol)",
+      "answer": "WTP provides reliable transaction-oriented communication for wireless networks. It supports request-response interactions with minimal overhead."
+    },
+    {
+      "title": "WTLS (Wireless Transport Layer Security)",
+      "answer": "WTLS provides security services such as encryption, authentication and data integrity in wireless communication environments."
+    },
+    {
+      "title": "WDP (Wireless Datagram Protocol)",
+      "answer": "WDP provides a common transport interface for upper WAP layers and enables communication across different wireless networks."
+    },
+    {
+      "title": "i-Mode",
+      "answer": "i-Mode is a mobile Internet service developed in Japan. It provides access to email, web services and online applications through packet-switched wireless networks."
+    },
+    {
+      "title": "Architecture of i-Mode",
+      "answer": "The architecture of i-Mode includes mobile handsets, packet-switched networks, content servers and gateway systems. It provides efficient Internet access for mobile users."
+    },
+    {
+      "title": "cHTML (Compact HTML)",
+      "answer": "cHTML is a simplified version of HTML designed for mobile devices. It supports essential web functionality while reducing complexity for small-screen environments."
+    },
+    {
+      "title": "Features of cHTML",
+      "answer": "cHTML supports lightweight web pages, mobile compatibility, efficient bandwidth usage and simplified document structures. It is optimized for mobile browsing."
+    },
+    {
+      "title": "Advantages and Limitations of cHTML",
+      "answer": "Advantages include simplicity, fast loading and mobile optimization. Limitations include reduced functionality and limited multimedia support compared to standard HTML."
+    },
+    {
+      "title": "Wireless Web Systems",
+      "answer": "Wireless Web Systems provide Internet access through wireless devices such as smartphones and tablets. They support mobile applications, communication and information access."
+    },
+    {
+      "title": "HTML vs cHTML",
+      "answer": "HTML is designed for desktop web pages and supports extensive features, while cHTML is a simplified version optimized for mobile devices. cHTML provides faster performance with limited functionality."
+    },
+    {
+      "title": "WAP vs i-Mode",
+      "answer": "WAP uses a dedicated protocol stack and WML for mobile browsing, whereas i-Mode uses packet-switched networks and cHTML. i-Mode generally offers better usability and richer content support."
+    }
+  ]
+}

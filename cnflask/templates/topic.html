@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="card shadow">
+
+    <div class="card-header bg-success text-white">
+
+        <h4 class="mb-0">
+            Unit-{{ unit_no }} : {{ topic.title }}
+        </h4>
+
+    </div>
+    <div class="card-body">
+
+        {% if topic.image %}
+
+        <img
+        src="{{ url_for('static',
+        filename='images/' + topic.image) }}"
+
+        class="img-fluid mb-4">
+
+        {% endif %}
+
+        <h4>Answer</h4>
+
+        <p style="white-space:pre-line">
+
+            {{ topic.answer }}
+
+        </p>
+
+    </div>
+
+</div>
+
+{% endblock %}

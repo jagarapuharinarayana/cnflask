@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4">
+
+    {{ title }}
+
+</h2>
+
+{% for q in questions %}
+
+<div class="card mb-3 shadow">
+
+    <div class="card-body">
+
+        <h5>
+
+            Q{{ loop.index }}.
+            {{ q.question }}
+
+        </h5>
+
+        <hr>
+
+        <p style="white-space:pre-line">
+
+            {{ q.answer }}
+
+        </p>
+
+    </div>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}

@@ -1,0 +1,237 @@
+{
+  "unit": "Unit 5",
+  "topics": [
+    {
+      "title": "IEEE 802 Standards",
+      "answer": "IEEE 802 standards define LAN and MAN communication protocols. The IEEE 802 project separates the Data Link Layer into LLC and MAC sublayers. These standards provide interoperability, standardization and efficient communication among network devices. Examples include IEEE 802.3 (Ethernet), IEEE 802.11 (Wireless LAN), IEEE 802.5 (Token Ring) and IEEE 802.15 (Wireless Personal Area Networks)."
+    },
+    {
+      "title": "IEEE 802 Reference Model",
+      "answer": "The IEEE 802 Reference Model modifies the OSI architecture by dividing the Data Link Layer into Logical Link Control (LLC) and Media Access Control (MAC) sublayers. LLC provides services to the Network Layer, while MAC controls access to the transmission medium. This model ensures standardization and compatibility among different LAN technologies."
+    },
+    {
+      "title": "Relationship Between IEEE 802 and OSI Model",
+      "answer": "The IEEE 802 architecture corresponds to the lower two layers of the OSI model. The Physical Layer remains unchanged, while the Data Link Layer is divided into LLC and MAC sublayers. LLC provides a common interface to the Network Layer, and MAC handles medium access. This structure improves flexibility and interoperability."
+    },
+    {
+      "title": "Logical Link Control (LLC)",
+      "answer": "LLC is the upper sublayer of the Data Link Layer. It provides flow control, error control and communication services to the Network Layer. LLC ensures reliable data transfer and allows multiple network protocols to operate over the same physical network."
+    },
+    {
+      "title": "Media Access Control (MAC)",
+      "answer": "MAC is the lower sublayer of the Data Link Layer responsible for controlling access to the transmission medium. It handles frame transmission, physical addressing, error detection and collision management. MAC protocols determine how devices share communication channels."
+    },
+    {
+      "title": "Functions of LLC",
+      "answer": "The functions of LLC include framing support, flow control, error control, protocol multiplexing and providing a uniform interface to the Network Layer. LLC ensures reliable communication between devices and manages logical connections."
+    },
+    {
+      "title": "Functions of MAC",
+      "answer": "MAC controls access to the communication medium, frame synchronization, physical addressing, error detection using CRC, collision handling and frame delivery. It determines when a station can transmit data."
+    },
+    {
+      "title": "Ethernet Addressing",
+      "answer": "Ethernet uses 48-bit MAC addresses to uniquely identify network interfaces. Each address consists of six bytes represented in hexadecimal notation. MAC addresses are assigned by manufacturers and ensure unique identification of devices on a LAN."
+    },
+    {
+      "title": "Unicast Address",
+      "answer": "A Unicast Address identifies a single network interface. Frames sent to a unicast address are delivered to one specific device. It supports one-to-one communication in Ethernet networks."
+    },
+    {
+      "title": "Multicast Address",
+      "answer": "A Multicast Address identifies a group of devices. Frames sent to a multicast address are delivered to all members of the group. It supports one-to-many communication and reduces network traffic compared to broadcasting."
+    },
+    {
+      "title": "Broadcast Address",
+      "answer": "The Broadcast Address in Ethernet is FF:FF:FF:FF:FF:FF. Frames sent to this address are delivered to all devices on the local network segment. Broadcasting is commonly used for network discovery and address resolution."
+    },
+    {
+      "title": "Manchester Encoding",
+      "answer": "Manchester Encoding represents each bit by a transition in the middle of the bit period. A low-to-high transition represents one binary value, while a high-to-low transition represents the other. It provides synchronization but requires higher bandwidth."
+    },
+    {
+      "title": "Differential Manchester Encoding",
+      "answer": "Differential Manchester Encoding uses transitions to represent data and synchronization. A transition at the beginning of the bit interval indicates one binary value, while its absence indicates the other. It provides better noise immunity and synchronization."
+    },
+    {
+      "title": "IEEE 802.3 Ethernet Frame Format",
+      "answer": "The IEEE 802.3 frame consists of Preamble, Start Frame Delimiter (SFD), Destination Address, Source Address, Length/Type field, Data field and Frame Check Sequence (FCS). This structure supports synchronization, addressing and error detection."
+    },
+    {
+      "title": "Preamble",
+      "answer": "The Preamble consists of 7 bytes of alternating 1s and 0s. It allows the receiver to synchronize with the sender before actual frame transmission begins."
+    },
+    {
+      "title": "Start Frame Delimiter (SFD)",
+      "answer": "The Start Frame Delimiter is a 1-byte field indicating the beginning of the actual Ethernet frame. It follows the Preamble and helps identify frame boundaries."
+    },
+    {
+      "title": "Destination Address",
+      "answer": "The Destination Address field contains the 48-bit MAC address of the intended receiver. Ethernet switches use this address to forward frames to the correct destination."
+    },
+    {
+      "title": "Source Address",
+      "answer": "The Source Address field contains the MAC address of the transmitting device. It identifies the sender of the Ethernet frame."
+    },
+    {
+      "title": "Length/Type Field",
+      "answer": "The Length/Type field specifies either the length of the payload or the protocol type encapsulated in the frame. It helps the receiver interpret the frame contents correctly."
+    },
+    {
+      "title": "Data Field",
+      "answer": "The Data Field contains the actual information being transmitted. Its size ranges from 46 to 1500 bytes. Padding may be added if the payload is shorter than the minimum required length."
+    },
+    {
+      "title": "CRC/FCS",
+      "answer": "The Frame Check Sequence (FCS) uses Cyclic Redundancy Check (CRC) for error detection. The receiver recalculates the CRC value and compares it with the received FCS to identify transmission errors."
+    },
+    {
+      "title": "Minimum and Maximum Frame Length",
+      "answer": "The minimum Ethernet frame length is 64 bytes, including headers and FCS. The maximum frame length is 1518 bytes. These limits ensure proper collision detection and efficient communication."
+    },
+    {
+      "title": "Collision Detection",
+      "answer": "Collision Detection is used in Ethernet to identify simultaneous transmissions on a shared medium. When a collision occurs, transmission stops and a retransmission procedure is initiated."
+    },
+    {
+      "title": "Slot Time",
+      "answer": "Slot Time is the maximum round-trip propagation delay in an Ethernet network. It is used in CSMA/CD to ensure that collisions are detected before frame transmission completes."
+    },
+    {
+      "title": "Relationship Between Slot Time and Maximum Network Length",
+      "answer": "The maximum network length is determined by the slot time and signal propagation speed. The network must be small enough to allow collisions to be detected within one slot time interval."
+    },
+    {
+      "title": "10Base5 (Thick Ethernet)",
+      "answer": "10Base5 uses thick coaxial cable, supports 10 Mbps transmission and allows cable lengths up to 500 meters. It offers long-distance communication but is expensive and difficult to install."
+    },
+    {
+      "title": "10Base2 (Thin Ethernet)",
+      "answer": "10Base2 uses thin coaxial cable and supports 10 Mbps transmission. It is cheaper and easier to install than 10Base5 but supports shorter cable lengths."
+    },
+    {
+      "title": "10Base-T",
+      "answer": "10Base-T uses twisted-pair cable and a star topology with hubs or switches. It supports 10 Mbps communication and is widely used in local area networks."
+    },
+    {
+      "title": "10Base-F",
+      "answer": "10Base-F uses fiber optic cable and supports high-speed communication over longer distances. It provides immunity to electromagnetic interference and improved reliability."
+    },
+    {
+      "title": "Comparison of Ethernet Standards",
+      "answer": "10Base5 uses thick coaxial cable, 10Base2 uses thin coaxial cable, 10Base-T uses twisted-pair cable and 10Base-F uses fiber optics. They differ in cost, installation complexity, distance and reliability."
+    },
+    {
+      "title": "Fast Ethernet",
+      "answer": "Fast Ethernet increases Ethernet speed from 10 Mbps to 100 Mbps while maintaining compatibility with existing Ethernet standards. It supports higher bandwidth and improved performance."
+    },
+    {
+      "title": "MAC Sublayer and Physical Layer in Fast Ethernet",
+      "answer": "Fast Ethernet retains the same MAC protocol as traditional Ethernet but introduces faster Physical Layer technologies to achieve 100 Mbps transmission rates."
+    },
+    {
+      "title": "100Base-TX",
+      "answer": "100Base-TX uses Category 5 twisted-pair cable and supports 100 Mbps transmission. It is one of the most widely used Fast Ethernet standards."
+    },
+    {
+      "title": "100Base-FX",
+      "answer": "100Base-FX uses fiber optic cable and supports high-speed communication over long distances. It is suitable for backbone and campus networks."
+    },
+    {
+      "title": "100Base-T4",
+      "answer": "100Base-T4 uses four pairs of Category 3 twisted-pair cable and supports 100 Mbps transmission. It was designed to work with older cabling systems."
+    },
+    {
+      "title": "Wireless LAN (IEEE 802.11)",
+      "answer": "Wireless LANs provide network connectivity using radio waves instead of cables. IEEE 802.11 defines standards for wireless communication, mobility, medium access and security."
+    },
+    {
+      "title": "Applications of Wireless LAN",
+      "answer": "Wireless LANs are used in homes, offices, educational institutions, airports, hospitals and public hotspots. They provide mobility, flexibility and easy deployment."
+    },
+    {
+      "title": "Advantages and Limitations of Wireless LAN",
+      "answer": "Advantages include mobility, flexibility, easy installation and scalability. Limitations include interference, security risks, lower bandwidth and signal attenuation."
+    },
+    {
+      "title": "Distributed Coordination Function (DCF)",
+      "answer": "DCF is the fundamental medium access method in IEEE 802.11. It uses CSMA/CA and contention-based access to allow multiple stations to share the wireless medium."
+    },
+    {
+      "title": "Point Coordination Function (PCF)",
+      "answer": "PCF is a centralized access method in which an access point controls communication using polling. It provides contention-free transmission periods."
+    },
+    {
+      "title": "Acknowledgement Mechanism",
+      "answer": "IEEE 802.11 uses acknowledgements to confirm successful frame reception. If an acknowledgment is not received, the sender retransmits the frame."
+    },
+    {
+      "title": "Interframe Spacing",
+      "answer": "Interframe spacing introduces controlled waiting periods between transmissions. Different spacing values provide priority and coordination among various frame types."
+    },
+    {
+      "title": "SIFS",
+      "answer": "Short Interframe Space (SIFS) is the shortest waiting interval and is used for acknowledgements, CTS frames and immediate responses."
+    },
+    {
+      "title": "PIFS",
+      "answer": "Point Coordination Function Interframe Space (PIFS) is used by the point coordinator to gain priority access over regular stations."
+    },
+    {
+      "title": "DIFS",
+      "answer": "Distributed Coordination Function Interframe Space (DIFS) is used before transmitting ordinary data frames in contention-based access."
+    },
+    {
+      "title": "EIFS",
+      "answer": "Extended Interframe Space (EIFS) is used after detecting transmission errors and provides additional waiting time before retransmission."
+    },
+    {
+      "title": "Hidden Terminal Problem",
+      "answer": "The Hidden Terminal Problem occurs when two stations cannot hear each other but both can communicate with a common receiver. Simultaneous transmissions cause collisions at the receiver."
+    },
+    {
+      "title": "Exposed Terminal Problem",
+      "answer": "The Exposed Terminal Problem occurs when a station unnecessarily refrains from transmitting because it senses a nearby transmission that would not actually interfere with its intended receiver."
+    },
+    {
+      "title": "RTS/CTS Mechanism",
+      "answer": "Request To Send (RTS) and Clear To Send (CTS) frames are used to reduce collisions caused by hidden terminals. A sender requests permission before transmission, and the receiver responds with CTS if the channel is available."
+    },
+    {
+      "title": "Authentication",
+      "answer": "Authentication verifies the identity of wireless devices before granting network access. It improves network security and prevents unauthorized usage."
+    },
+    {
+      "title": "Association",
+      "answer": "Association establishes a connection between a wireless station and an access point, enabling data communication within the network."
+    },
+    {
+      "title": "Reassociation",
+      "answer": "Reassociation allows a wireless station to move from one access point to another while maintaining network connectivity."
+    },
+    {
+      "title": "Disassociation",
+      "answer": "Disassociation terminates the association between a wireless station and an access point, ending communication."
+    },
+    {
+      "title": "IEEE 802.11 Frame Format",
+      "answer": "The IEEE 802.11 frame contains Frame Control, Duration, Address fields, Sequence Control, Data field and CRC. It supports wireless communication, addressing and error detection."
+    },
+    {
+      "title": "FHSS",
+      "answer": "Frequency Hopping Spread Spectrum changes carrier frequencies rapidly according to a predefined sequence. It provides resistance to interference and improves security."
+    },
+    {
+      "title": "DSSS",
+      "answer": "Direct Sequence Spread Spectrum spreads data across a wider frequency band using a spreading code. It improves resistance to noise and interference."
+    },
+    {
+      "title": "OFDM",
+      "answer": "Orthogonal Frequency Division Multiplexing divides a channel into multiple orthogonal subcarriers. It provides high data rates, efficient spectrum utilization and resistance to multipath fading."
+    },
+    {
+      "title": "HR-DSSS",
+      "answer": "High Rate Direct Sequence Spread Spectrum is an enhanced DSSS technique used in IEEE 802.11b. It supports higher transmission rates while maintaining compatibility with existing systems."
+    }
+  ]
+}

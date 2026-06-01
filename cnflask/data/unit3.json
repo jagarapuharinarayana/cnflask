@@ -1,0 +1,133 @@
+{
+  "unit": "Unit 3",
+  "topics": [
+    {
+      "title": "Design Issues of Data Link Layer",
+      "answer": "The Data Link Layer is responsible for reliable node-to-node communication. Its major design issues include framing, flow control, error control, and providing services to the network layer. It ensures that data is transmitted efficiently and accurately between adjacent nodes."
+    },
+    {
+      "title": "Services Provided to Network Layer",
+      "answer": "The Data Link Layer provides three types of services to the Network Layer: Unacknowledged Connectionless Service, Acknowledged Connectionless Service, and Acknowledged Connection-Oriented Service. These services ensure proper delivery of frames with varying levels of reliability and error recovery."
+    },
+    {
+      "title": "Framing",
+      "answer": "Framing is the process of dividing a stream of bits into identifiable frames. It helps the receiver recognize the beginning and end of each frame. Common framing methods include Character Count, Character Stuffing, Bit Stuffing, and Physical Layer Coding Violations."
+    },
+    {
+      "title": "Flow Control",
+      "answer": "Flow control regulates the rate of data transmission between sender and receiver. It prevents the sender from overwhelming the receiver with excessive data. Common techniques include Stop-and-Wait Protocol and Sliding Window Protocol."
+    },
+    {
+      "title": "Error Control",
+      "answer": "Error control ensures reliable data transmission by detecting and correcting errors that occur during communication. Techniques such as CRC, Checksum, Parity Check, and Hamming Code are commonly used."
+    },
+    {
+      "title": "Character Count",
+      "answer": "Character Count framing uses a field in the frame header to specify the number of characters contained in the frame. The receiver uses this count to determine the frame boundary. A corrupted count field may cause synchronization problems."
+    },
+    {
+      "title": "Character Stuffing",
+      "answer": "Character Stuffing uses special characters to mark frame boundaries. If a special character appears within data, an escape character is inserted before it. The receiver removes the escape character during processing."
+    },
+    {
+      "title": "Bit Stuffing",
+      "answer": "Bit Stuffing is used in bit-oriented protocols. Whenever five consecutive 1s appear in the data, a 0 is inserted automatically. The receiver removes the inserted 0 to restore the original data. This prevents confusion with flag patterns."
+    },
+    {
+      "title": "Physical Layer Coding Violations",
+      "answer": "Certain unused signal patterns at the physical layer are employed to indicate frame boundaries. This method avoids the need for stuffing and simplifies frame synchronization."
+    },
+    {
+      "title": "Parity Check",
+      "answer": "Parity Check is a simple error detection technique. An extra parity bit is added to make the number of 1s either even or odd. The receiver verifies the parity to detect single-bit errors."
+    },
+    {
+      "title": "CRC (Cyclic Redundancy Check)",
+      "answer": "CRC is a powerful error detection technique. The sender divides the data polynomial by a generator polynomial and appends the remainder to the frame. The receiver performs the same division to check for transmission errors."
+    },
+    {
+      "title": "Checksum",
+      "answer": "Checksum is calculated by summing data segments and transmitting the complement of the result. The receiver recomputes the checksum and compares it with the received value to detect errors."
+    },
+    {
+      "title": "Hamming Code",
+      "answer": "Hamming Code is an error correction technique capable of detecting and correcting single-bit errors. It uses redundant parity bits placed at specific positions within the data."
+    },
+    {
+      "title": "Stop-and-Wait Protocol",
+      "answer": "In Stop-and-Wait Protocol, the sender transmits one frame and waits for an acknowledgment before sending the next frame. It is simple but inefficient for high-speed networks with large propagation delays."
+    },
+    {
+      "title": "Sliding Window Protocol",
+      "answer": "Sliding Window Protocol allows multiple frames to be sent before receiving acknowledgments. Both sender and receiver maintain windows that determine which frames can be transmitted and accepted. This improves channel utilization."
+    },
+    {
+      "title": "Stop-and-Wait ARQ",
+      "answer": "Stop-and-Wait ARQ adds error recovery to Stop-and-Wait Protocol. If an acknowledgment is not received within a specified time, the sender retransmits the frame."
+    },
+    {
+      "title": "Go-Back-N ARQ",
+      "answer": "In Go-Back-N ARQ, the sender can transmit multiple frames without waiting for acknowledgments. If an error occurs, the erroneous frame and all subsequent frames are retransmitted."
+    },
+    {
+      "title": "Selective Repeat ARQ",
+      "answer": "Selective Repeat ARQ retransmits only the frames that are lost or corrupted. It provides better efficiency than Go-Back-N ARQ but requires more buffer space and complexity."
+    },
+    {
+      "title": "Piggybacking",
+      "answer": "Piggybacking combines acknowledgment information with outgoing data frames instead of sending separate acknowledgment frames. This reduces communication overhead and improves efficiency."
+    },
+    {
+      "title": "HDLC (High Level Data Link Control)",
+      "answer": "HDLC is a bit-oriented Data Link Layer protocol developed by ISO. It provides reliable communication through framing, error detection, and flow control. HDLC supports point-to-point and multipoint communication."
+    },
+    {
+      "title": "HDLC Stations",
+      "answer": "HDLC defines three station types: Primary Station, Secondary Station, and Combined Station. The Primary Station controls communication, while Secondary Stations operate under its supervision."
+    },
+    {
+      "title": "HDLC Modes",
+      "answer": "HDLC supports Normal Response Mode (NRM), Asynchronous Response Mode (ARM), and Asynchronous Balanced Mode (ABM). Each mode defines the communication relationship between stations."
+    },
+    {
+      "title": "HDLC Frame Format",
+      "answer": "An HDLC frame consists of Flag, Address, Control, Information, Frame Check Sequence (FCS), and Ending Flag fields. Flags mark frame boundaries and FCS provides error detection."
+    },
+    {
+      "title": "HDLC Control Fields",
+      "answer": "The Control Field identifies the frame type and carries sequence numbers. HDLC supports Information Frames (I-frames), Supervisory Frames (S-frames), and Unnumbered Frames (U-frames)."
+    },
+    {
+      "title": "PPP (Point-to-Point Protocol)",
+      "answer": "PPP is a Data Link Layer protocol used for direct communication between two nodes. It provides framing, authentication, error detection, and support for multiple network layer protocols."
+    },
+    {
+      "title": "PPP Frame Format",
+      "answer": "PPP frame format contains Flag, Address, Control, Protocol, Information, and FCS fields. It is similar to HDLC but simplified for point-to-point communication."
+    },
+    {
+      "title": "PPP Phases",
+      "answer": "PPP communication occurs in phases: Link Establishment, Authentication, Network Layer Protocol Configuration, Data Transfer, and Link Termination."
+    },
+    {
+      "title": "LCP (Link Control Protocol)",
+      "answer": "LCP is responsible for establishing, configuring, testing, and terminating PPP links. It negotiates parameters such as frame size and authentication methods."
+    },
+    {
+      "title": "PAP (Password Authentication Protocol)",
+      "answer": "PAP is a simple PPP authentication method in which the username and password are transmitted in plain text. It provides basic authentication but has security limitations."
+    },
+    {
+      "title": "CHAP (Challenge Handshake Authentication Protocol)",
+      "answer": "CHAP is a secure authentication protocol that uses challenge-response mechanisms and hashing algorithms. Passwords are never transmitted directly over the network."
+    },
+    {
+      "title": "PPP Multiplexing",
+      "answer": "PPP Multiplexing enables multiple network layer protocols to share a single PPP connection. The Protocol field identifies the encapsulated protocol."
+    },
+    {
+      "title": "Virtual Circuit vs Datagram Network",
+      "answer": "Virtual Circuit Networks establish a logical connection before data transfer, ensuring packets follow the same route. Datagram Networks route each packet independently without connection setup. Virtual Circuits provide ordered delivery, while Datagram Networks offer flexibility and robustness."
+    }
+  ]
+}

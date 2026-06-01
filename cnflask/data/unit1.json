@@ -1,0 +1,73 @@
+{
+  "unit": "Unit 1",
+  "topics": [
+    {
+      "title": "Applications of Networks",
+      "answer": "Computer networks are widely used in communication,\n resource sharing, \n online education,\n e-commerce, \nbanking, \n ~entertainment and cloud computing. Networks allow users to share hardware devices such as printers, software resources and data. They support email, video conferencing, file transfer and social networking. Modern applications include IoT, telemedicine and distributed computing. Networks improve efficiency, reduce costs and enable global connectivity."
+    },
+    {
+      "title": "Goals of Networks",
+      "answer": "The main goals of computer networks are resource sharing, high reliability, cost reduction, communication and scalability. Resource sharing enables multiple users to access hardware and software resources. Reliability is improved through redundant links and backup systems. Networks reduce costs by sharing expensive devices. They facilitate communication through email and messaging services. Scalability allows networks to grow according to organizational requirements."
+    },
+    {
+      "title": "Point-to-Point vs Broadcast Networks",
+      "answer": "Point-to-Point networks establish a dedicated communication link between two devices. Data travels directly from source to destination. Examples include telephone lines and leased lines. Broadcast networks use a shared communication channel where a message sent by one node can be received by all nodes. LAN technologies such as Ethernet operate using broadcast communication. Point-to-Point networks provide privacy and dedicated bandwidth, whereas broadcast networks are economical and easier to implement."
+    },
+    {
+      "title": "Network Topologies",
+      "answer": "Network topology refers to the physical or logical arrangement of devices in a network. Common topologies include Bus, Ring, Star, Tree, Mesh and Hybrid. The choice of topology affects network performance, reliability, scalability and cost. Each topology has unique advantages and disadvantages depending on the application and network size."
+    },
+    {
+      "title": "Bus Topology",
+      "answer": "In Bus topology, all devices are connected to a single backbone cable. Data transmitted by a node travels along the cable and is received by all nodes. It is simple and inexpensive to install. Failure of the backbone cable can bring down the entire network. It is suitable for small networks but difficult to troubleshoot in large installations."
+    },
+    {
+      "title": "Ring Topology",
+      "answer": "In Ring topology, each node is connected to two neighboring nodes, forming a closed loop. Data travels around the ring in one direction. Token passing is commonly used to avoid collisions. It provides equal access to all nodes. Failure of a single node or link may disrupt communication unless a dual ring is used."
+    },
+    {
+      "title": "Star Topology",
+      "answer": "In Star topology, all devices are connected to a central hub or switch. Communication between nodes passes through the central device. It is easy to install, manage and troubleshoot. Failure of a single node does not affect the network, but failure of the hub or switch can stop communication. It is widely used in modern LANs."
+    },
+    {
+      "title": "Tree Topology",
+      "answer": "Tree topology is a hierarchical structure formed by connecting multiple star networks. It consists of a root node and branches. It is scalable and suitable for large organizations. Fault isolation is easier than in bus topology. However, failure of higher-level devices may affect multiple segments."
+    },
+    {
+      "title": "Mesh Topology",
+      "answer": "In Mesh topology, every node is connected to every other node either directly or partially. It provides high reliability and fault tolerance because multiple paths exist between nodes. Data can be rerouted if a link fails. The major disadvantages are high installation cost and complex cabling requirements."
+    },
+    {
+      "title": "Hybrid Topology",
+      "answer": "Hybrid topology combines two or more network topologies such as Star-Bus or Star-Ring. It offers flexibility and scalability while taking advantage of different topological structures. Hybrid networks are widely used in enterprises. The main disadvantages are higher cost and increased complexity."
+    },
+    {
+      "title": "OSI Reference Model",
+      "answer": "The OSI (Open Systems Interconnection) Reference Model is a seven-layer architecture developed by ISO for standardizing network communication. The layers are Physical, Data Link, Network, Transport, Session, Presentation and Application. Each layer performs specific functions and provides services to the layer above it. The model simplifies network design, troubleshooting and interoperability between different systems."
+    },
+    {
+      "title": "TCP/IP Model",
+      "answer": "The TCP/IP model is the protocol architecture used on the Internet. It consists of four layers: Application Layer, Transport Layer, Internet Layer and Network Access Layer. Protocols such as HTTP, FTP, SMTP, TCP, UDP and IP operate within this model. It provides reliable communication, routing and end-to-end connectivity. TCP/IP is practical and widely implemented compared to the OSI model."
+    },
+    {
+      "title": "Comparison of OSI and TCP/IP",
+      "answer": "OSI has seven layers while TCP/IP has four layers. OSI is a reference model developed by ISO, whereas TCP/IP is a protocol suite developed by DARPA. In OSI, Session and Presentation layers are separate, but in TCP/IP they are included within the Application layer. OSI provides clear separation of services, interfaces and protocols. TCP/IP is widely implemented and forms the basis of the Internet."
+    },
+    {
+      "title": "Internet, ARPANET and NSFNET",
+      "answer": "ARPANET was the first packet-switched network developed by the U.S. Department of Defense. It laid the foundation for the Internet. NSFNET was developed by the National Science Foundation to connect research institutions and universities. It expanded networking infrastructure and eventually evolved into the modern Internet. The Internet is a global network of interconnected networks using TCP/IP protocols."
+    },
+    {
+      "title": "LAN, MAN and WAN",
+      "answer": "LAN (Local Area Network) covers a small geographic area such as a building or campus. MAN (Metropolitan Area Network) covers a city or metropolitan region. WAN (Wide Area Network) covers large geographical areas including countries and continents. LANs provide high speed and low latency, whereas WANs connect remote locations through public or private communication links."
+    },
+    {
+      "title": "X.25 Protocol",
+      "answer": "X.25 is a packet-switched network protocol developed by ITU-T for reliable data communication over public networks. It provides error control, flow control and virtual circuit communication. X.25 operates at the Physical, Data Link and Network layers. It was widely used before modern Internet technologies and served as the basis for many early data communication systems."
+    },
+    {
+      "title": "RS-232 Interface",
+      "answer": "RS-232 is a serial communication standard used for data exchange between computers and peripheral devices. It defines voltage levels, connectors and transmission characteristics. Common applications include modem communication and serial device interfaces. RS-232 supports full-duplex communication and simple implementation. Although largely replaced by USB and Ethernet, it is still used in industrial systems."
+    }
+  ]
+}
